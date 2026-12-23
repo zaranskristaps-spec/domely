@@ -1,0 +1,9 @@
+{
+  "projectId": "62936996",
+  "functions": {
+    "send-offer-email": {
+      "hasChanged": false,
+      "hash": "9f5f75d3aa79f644afb3b43fb4b13142276cb1cd3aee52e4c21e9cb88a9f3164"
+    }
+  }
+}
